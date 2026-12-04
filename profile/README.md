@@ -1,14 +1,12 @@
 <h1><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.svg" /><img src="assets/profile/hero.svg" width="100%" alt="OpenCoven: AI that can stay." /></picture></h1>
 
-**A home for your AI familiars.**
-
-OpenCoven builds local-first tools for working with AI agents that have a name, a purpose, memory, and clear boundaries. Our goal is continuity: keeping the familiar and the work yours as models, tools, and sessions change.
+<picture><source media="(max-width: 600px)" srcset="assets/profile/field-guide-mobile.svg" /><img src="assets/profile/field-guide.svg" width="100%" alt="A home for your AI familiars. OpenCoven builds local-first tools for working with AI agents that have a name, a purpose, memory, and clear boundaries. Our goal is continuity: keeping the familiar and the work yours as models, tools, and sessions change." /></picture>
 
 <p align="center"><a href="https://opencoven.ai"><picture><source media="(max-width: 600px)" srcset="assets/profile/website-mobile.svg" /><img src="assets/profile/website.svg" width="50%" alt="Website. start here." /></picture></a><a href="https://docs.opencoven.ai"><picture><source media="(max-width: 600px)" srcset="assets/profile/docs-mobile.svg" /><img src="assets/profile/docs.svg" width="50%" alt="Documentation. read the guides." /></picture></a><br /><a href="https://discord.gg/opencoven"><picture><source media="(max-width: 600px)" srcset="assets/profile/discord-mobile.svg" /><img src="assets/profile/discord.svg" width="50%" alt="Discord. join the community." /></picture></a><a href="https://x.com/OpenCvn"><picture><source media="(max-width: 600px)" srcset="assets/profile/x-mobile.svg" /><img src="assets/profile/x.svg" width="50%" alt="X / @OpenCvn. follow updates." /></picture></a></p>
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile/start-mobile.svg" /><img src="assets/profile/start.svg" width="100%" alt="Find your starting point" /></picture></h2>
 
-<p align="center"><a href="https://github.com/OpenCoven/coven"><picture><source media="(max-width: 600px)" srcset="assets/profile/coven-mobile.svg" /><img src="assets/profile/coven.svg" width="50%" alt="Coven: Run coding agents in your project from the terminal.." /></picture></a><a href="https://github.com/OpenCoven/coven-cave"><picture><source media="(max-width: 600px)" srcset="assets/profile/cave-mobile.svg" /><img src="assets/profile/cave.svg" width="50%" alt="Coven Cave: Manage familiar chats, tasks, and agent work.." /></picture></a><br /><a href="https://github.com/OpenCoven/chat"><picture><source media="(max-width: 600px)" srcset="assets/profile/chat-mobile.svg" /><img src="assets/profile/chat.svg" width="50%" alt="Coven Chat: Chat with familiars through the local Coven CLI.." /></picture></a><a href="https://github.com/OpenCoven/open-sesame"><picture><source media="(max-width: 600px)" srcset="assets/profile/sesame-mobile.svg" /><img src="assets/profile/sesame.svg" width="50%" alt="Open Sesame: Bring notes, tasks, tools, and terminals together.." /></picture></a></p>
+<p align="center"><a href="https://github.com/OpenCoven/coven"><picture><source media="(max-width: 600px)" srcset="assets/profile/coven-mobile.svg" /><img src="assets/profile/coven.svg" width="50%" alt="Coven: Run coding agents in your project from the terminal." /></picture></a><a href="https://github.com/OpenCoven/coven-cave"><picture><source media="(max-width: 600px)" srcset="assets/profile/cave-mobile.svg" /><img src="assets/profile/cave.svg" width="50%" alt="Coven Cave: Manage familiar chats, tasks, and agent work." /></picture></a><br /><a href="https://github.com/OpenCoven/chat"><picture><source media="(max-width: 600px)" srcset="assets/profile/chat-mobile.svg" /><img src="assets/profile/chat.svg" width="50%" alt="Coven Chat: Chat with familiars through the local Coven CLI." /></picture></a><a href="https://github.com/OpenCoven/open-sesame"><picture><source media="(max-width: 600px)" srcset="assets/profile/sesame-mobile.svg" /><img src="assets/profile/sesame.svg" width="50%" alt="Open Sesame: Bring notes, tasks, tools, and terminals together." /></picture></a></p>
 
 Coven works with Codex, Claude Code, and GitHub Copilot CLI. Cave has a native iOS companion. Open Sesame includes a macOS companion and a PTY/SSH bridge.
 
@@ -17,14 +15,14 @@ Coven works with Codex, Claude Code, and GitHub Copilot CLI. Cave has a native i
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile/cli-mobile.svg" /><img src="assets/profile/cli.svg" width="100%" alt="Start with Coven" /></picture></h2>
 
-Install the CLI and check your environment:
+<h3><picture><source media="(max-width: 600px)" srcset="assets/profile/install-flow-mobile.svg" /><img src="assets/profile/install-flow.svg" width="100%" alt="Install and check the CLI." /></picture></h3>
 
 ```bash
 npm install -g @opencoven/cli
 coven doctor
 ```
 
-Then launch a coding session inside your project:
+<h3><picture><source media="(max-width: 600px)" srcset="assets/profile/launch-flow-mobile.svg" /><img src="assets/profile/launch-flow.svg" width="100%" alt="Launch a session in your project." /></picture></h3>
 
 ```bash
 cd my-project
@@ -40,10 +38,9 @@ Prefer an app? Follow the installation instructions for [Cave](https://github.co
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile/architecture-mobile.svg" /><img src="assets/profile/architecture.svg" width="100%" alt="What holds it together" /></picture></h2>
 
-- **Identity with continuity.** The [Familiar Contract](https://github.com/OpenCoven/familiar-contract) is a draft open specification for named identity, defined purpose, bounded authority, persistent memory, and a protected relationship with a person.
-- **Authority outside the agent.** Coven's local daemon owns session boundaries. [Threads](https://github.com/OpenCoven/coven-threads) supplies protected-authority validation contracts; full conformance remains subject to its documented limits.
-- **Visible work.** Project-scoped sessions, durable records, and inspectable activity make agent work easier to follow and steer.
-- **Choice of harness.** Coven provides shared session infrastructure rather than replacing every coding tool with a single provider.
+<p align="center"><a href="https://github.com/OpenCoven/familiar-contract"><picture><source media="(max-width: 600px)" srcset="assets/profile/identity-panel-mobile.svg" /><img src="assets/profile/identity-panel.svg" width="50%" alt="Familiar Contract: draft specification for named identity, defined purpose, bounded authority, persistent memory, and a protected relationship with a person." /></picture></a><a href="https://github.com/OpenCoven/coven-threads"><picture><source media="(max-width: 600px)" srcset="assets/profile/authority-panel-mobile.svg" /><img src="assets/profile/authority-panel.svg" width="50%" alt="Threads supplies protected-authority validation contracts. Coven’s daemon owns session boundaries. Conformance remains subject to documented limits." /></picture></a><br /><a href="https://docs.opencoven.ai"><picture><source media="(max-width: 600px)" srcset="assets/profile/evidence-panel-mobile.svg" /><img src="assets/profile/evidence-panel.svg" width="50%" alt="Visible work: read about project-scoped sessions, durable records, and inspectable activity." /></picture></a><a href="https://github.com/OpenCoven/coven"><picture><source media="(max-width: 600px)" srcset="assets/profile/harness-panel-mobile.svg" /><img src="assets/profile/harness-panel.svg" width="50%" alt="Choice of harness: Coven provides shared session infrastructure without replacing each coding tool." /></picture></a></p>
+
+The Familiar Contract is a draft. Threads conformance remains subject to its documented limits.
 
 Explore the [documentation](https://docs.opencoven.ai), [brand system](https://github.com/OpenCoven/brand), or [full repository collection](https://github.com/orgs/OpenCoven/repositories).
 
@@ -51,9 +48,8 @@ Explore the [documentation](https://docs.opencoven.ai), [brand system](https://g
 
 Start with the repository you use. Read its contribution instructions, pick a focused issue, and tell us what you tested.
 
-- [Find good first issues](https://github.com/search?q=org%3AOpenCoven+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
-- Read the [contribution guide](https://github.com/OpenCoven/.github/blob/main/CONTRIBUTING.md), including DCO sign-off
-- [Join the Discord](https://discord.gg/opencoven) to discuss ideas and share your work
-- Report vulnerabilities **privately** through the [security policy](https://github.com/OpenCoven/.github/blob/main/SECURITY.md), not a public issue
+<p align="center"><a href="https://github.com/search?q=org%3AOpenCoven+label%3A%22good+first+issue%22+state%3Aopen&amp;type=issues"><picture><source media="(max-width: 600px)" srcset="assets/profile/issue-link-mobile.svg" /><img src="assets/profile/issue-link.svg" width="50%" alt="Find good first issues. Pick a focused task you can test." /></picture></a><a href="https://github.com/OpenCoven/.github/blob/main/CONTRIBUTING.md"><picture><source media="(max-width: 600px)" srcset="assets/profile/guide-link-mobile.svg" /><img src="assets/profile/guide-link.svg" width="50%" alt="Read the contribution guide, including DCO sign-off." /></picture></a><br /><a href="https://discord.gg/opencoven"><picture><source media="(max-width: 600px)" srcset="assets/profile/community-link-mobile.svg" /><img src="assets/profile/community-link.svg" width="50%" alt="Join the Discord to discuss ideas and share your work." /></picture></a><a href="https://github.com/OpenCoven/.github/blob/main/SECURITY.md"><picture><source media="(max-width: 600px)" srcset="assets/profile/security-link-mobile.svg" /><img src="assets/profile/security-link.svg" width="50%" alt="Report vulnerabilities privately through the security policy, not a public issue." /></picture></a></p>
 
-Our [code of conduct](https://github.com/OpenCoven/.github/blob/main/CODE_OF_CONDUCT.md) applies across OpenCoven spaces. For help, see [support](https://github.com/OpenCoven/.github/blob/main/SUPPORT.md).
+Report vulnerabilities **privately**, not in public issues.
+
+<p align="center"><a href="https://github.com/OpenCoven/.github/blob/main/CODE_OF_CONDUCT.md"><picture><source media="(max-width: 600px)" srcset="assets/profile/conduct-link-mobile.svg" /><img src="assets/profile/conduct-link.svg" width="50%" alt="Read the code of conduct, which applies across OpenCoven spaces." /></picture></a><a href="https://github.com/OpenCoven/.github/blob/main/SUPPORT.md"><picture><source media="(max-width: 600px)" srcset="assets/profile/support-link-mobile.svg" /><img src="assets/profile/support-link.svg" width="50%" alt="Get support for an OpenCoven project." /></picture></a></p>

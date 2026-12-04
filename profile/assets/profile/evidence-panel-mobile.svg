@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="121" viewBox="0 0 270 121" role="img" aria-labelledby="title">
+<title id="title">Visible work</title><rect x="0.5" y="3.5" width="265.5" height="114" rx="14" fill="#1B1920" stroke="#433C4E"/>
+
+<g fill="none" stroke="#9A8ECD" stroke-opacity=".78" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" transform="translate(218 14) scale(0.63)"><rect x="5" y="8" width="39" height="36" rx="5"/><path d="M13 17h21m-21 8h16m-16 8h22"/></g>
+<text x="16" y="27" font-family="monospace" font-size="11.5" font-weight="650" letter-spacing="1" fill="#B3A7DC">INSPECTABLE ACTIVITY</text><text x="16" y="56" font-family="system-ui,sans-serif" font-size="23" font-weight="650" letter-spacing="0" fill="#F4F1F7">Visible work</text>
+<text x="16" y="82" font-family="system-ui,sans-serif" font-size="15.3" font-weight="400" letter-spacing="0" fill="#CEC8D6">See project-scoped sessions</text>
+<text x="16" y="102" font-family="system-ui,sans-serif" font-size="15.3" font-weight="400" letter-spacing="0" fill="#CEC8D6">and durable records.</text>
+</svg>
