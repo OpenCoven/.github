@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="62" viewBox="0 0 240 62" role="img" aria-labelledby="title">
+<title id="title">X / @OpenCvn</title>
+<rect x="4" y="3.5" width="235.5" height="55" rx="11" fill="#221F2A" stroke="#433C4E"/>
+<g transform="translate(189 16) scale(0.65)" fill="none" stroke="#9A8ECD" stroke-width="1.35" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h5l5-8 7 17 7-17 6 8h5"/><circle cx="3" cy="17" r="2"/><circle cx="38" cy="17" r="2"/></g>
+<text x="15" y="22" font-family="monospace" font-size="10.5" fill="#B3A7DC" font-weight="650" letter-spacing=".8">FOLLOW UPDATES</text>
+<text x="15" y="45" font-family="system-ui,sans-serif" font-size="21" fill="#F4F1F7" font-weight="650">X / @OpenCvn</text>
+
+</svg>

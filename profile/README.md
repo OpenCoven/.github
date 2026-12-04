@@ -1,24 +1,21 @@
-# OpenCoven
+<h1><picture><source media="(max-width: 600px)" srcset="assets/profile/hero-mobile.svg" /><img src="assets/profile/hero.svg" width="100%" alt="OpenCoven: AI that can stay." /></picture></h1>
 
 **A home for your AI familiars.**
 
 OpenCoven builds local-first tools for working with AI agents that have a name, a purpose, memory, and clear boundaries. Our goal is continuity: keeping the familiar and the work yours as models, tools, and sessions change.
 
-[Website](https://opencoven.ai) · [Documentation](https://docs.opencoven.ai) · [Discord](https://discord.gg/opencoven) · [X](https://x.com/OpenCvn)
+<p align="center"><a href="https://opencoven.ai"><picture><source media="(max-width: 600px)" srcset="assets/profile/website-mobile.svg" /><img src="assets/profile/website.svg" width="50%" alt="Website. start here." /></picture></a><a href="https://docs.opencoven.ai"><picture><source media="(max-width: 600px)" srcset="assets/profile/docs-mobile.svg" /><img src="assets/profile/docs.svg" width="50%" alt="Documentation. read the guides." /></picture></a><br /><a href="https://discord.gg/opencoven"><picture><source media="(max-width: 600px)" srcset="assets/profile/discord-mobile.svg" /><img src="assets/profile/discord.svg" width="50%" alt="Discord. join the community." /></picture></a><a href="https://x.com/OpenCvn"><picture><source media="(max-width: 600px)" srcset="assets/profile/x-mobile.svg" /><img src="assets/profile/x.svg" width="50%" alt="X / @OpenCvn. follow updates." /></picture></a></p>
 
-## Find your starting point
+<h2><picture><source media="(max-width: 600px)" srcset="assets/profile/start-mobile.svg" /><img src="assets/profile/start.svg" width="100%" alt="Find your starting point" /></picture></h2>
 
-| If you want to… | Start here |
-|---|---|
-| Run coding agents from your terminal | **[Coven](https://github.com/OpenCoven/coven)** · A Rust runtime for project-scoped sessions with Codex, Claude Code, and GitHub Copilot CLI. |
-| Manage familiar conversations, tasks, and agent work | **[Coven Cave](https://github.com/OpenCoven/coven-cave)** · The desktop control room, with a native iOS companion. |
-| Just chat with your familiars | **[Coven Chat](https://github.com/OpenCoven/chat)** · A focused desktop app connected to the Coven CLI on your computer. |
-| Bring notes, tasks, tools, and terminals into one workspace | **[Open Sesame](https://github.com/OpenCoven/open-sesame)** · A local widget workspace with a macOS companion and PTY/SSH bridge. |
+<p align="center"><a href="https://github.com/OpenCoven/coven"><picture><source media="(max-width: 600px)" srcset="assets/profile/coven-mobile.svg" /><img src="assets/profile/coven.svg" width="50%" alt="Coven: Run coding agents in your project from the terminal.." /></picture></a><a href="https://github.com/OpenCoven/coven-cave"><picture><source media="(max-width: 600px)" srcset="assets/profile/cave-mobile.svg" /><img src="assets/profile/cave.svg" width="50%" alt="Coven Cave: Manage familiar chats, tasks, and agent work.." /></picture></a><br /><a href="https://github.com/OpenCoven/chat"><picture><source media="(max-width: 600px)" srcset="assets/profile/chat-mobile.svg" /><img src="assets/profile/chat.svg" width="50%" alt="Coven Chat: Chat with familiars through the local Coven CLI.." /></picture></a><a href="https://github.com/OpenCoven/open-sesame"><picture><source media="(max-width: 600px)" srcset="assets/profile/sesame-mobile.svg" /><img src="assets/profile/sesame.svg" width="50%" alt="Open Sesame: Bring notes, tasks, tools, and terminals together.." /></picture></a></p>
+
+Coven works with Codex, Claude Code, and GitHub Copilot CLI. Cave has a native iOS companion. Open Sesame includes a macOS companion and a PTY/SSH bridge.
 
 > [!NOTE]
 > OpenCoven is in active development. Platform support, installation requirements, and readiness differ by project. Follow each repository's current README and release notes; a preview or source build is not a promise of a finished integration.
 
-## Start with Coven
+<h2><picture><source media="(max-width: 600px)" srcset="assets/profile/cli-mobile.svg" /><img src="assets/profile/cli.svg" width="100%" alt="Start with Coven" /></picture></h2>
 
 Install the CLI and check your environment:
 
@@ -41,7 +38,7 @@ The CLI supports macOS, glibc-based Linux x64, and Windows x64. Provider login a
 
 Prefer an app? Follow the installation instructions for [Cave](https://github.com/OpenCoven/coven-cave#install), [Chat](https://github.com/OpenCoven/chat), or [Open Sesame](https://github.com/OpenCoven/open-sesame). Open Sesame's native host is currently macOS; its browser preview does not provide local machine access.
 
-## What holds it together
+<h2><picture><source media="(max-width: 600px)" srcset="assets/profile/architecture-mobile.svg" /><img src="assets/profile/architecture.svg" width="100%" alt="What holds it together" /></picture></h2>
 
 - **Identity with continuity.** The [Familiar Contract](https://github.com/OpenCoven/familiar-contract) is a draft open specification for named identity, defined purpose, bounded authority, persistent memory, and a protected relationship with a person.
 - **Authority outside the agent.** Coven's local daemon owns session boundaries. [Threads](https://github.com/OpenCoven/coven-threads) supplies protected-authority validation contracts; full conformance remains subject to its documented limits.
@@ -50,7 +47,7 @@ Prefer an app? Follow the installation instructions for [Cave](https://github.co
 
 Explore the [documentation](https://docs.opencoven.ai), [brand system](https://github.com/OpenCoven/brand), or [full repository collection](https://github.com/orgs/OpenCoven/repositories).
 
-## Build with us
+<h2><picture><source media="(max-width: 600px)" srcset="assets/profile/contribute-mobile.svg" /><img src="assets/profile/contribute.svg" width="100%" alt="Build with us" /></picture></h2>
 
 Start with the repository you use. Read its contribution instructions, pick a focused issue, and tell us what you tested.
 

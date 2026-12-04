@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="141" viewBox="0 0 500 141" role="img" aria-labelledby="title">
+<title id="title">Coven</title>
+<rect x="0.5" y="3.5" width="495.5" height="134" rx="14" fill="#1B1920" stroke="#433C4E"/>
+<g transform="translate(434 18) scale(0.9)" fill="none" stroke="#9A8ECD" stroke-width="1.35" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="34" height="24" rx="4"/><path d="M3 11h34M11 16l4 4-4 4m9 0h9"/></g>
+<text x="22" y="25" font-family="monospace" font-size="12" fill="#B3A7DC" font-weight="650" letter-spacing=".8">01 / RUNTIME</text>
+<text x="22" y="63" font-family="system-ui,sans-serif" font-size="29" fill="#F4F1F7" font-weight="650">Coven</text>
+<text x="22" y="93" font-family="system-ui,sans-serif" font-size="16" fill="#CEC8D6" font-weight="400">Run coding agents in your</text>
+<text x="22" y="114" font-family="system-ui,sans-serif" font-size="16" fill="#CEC8D6" font-weight="400">project from the terminal.</text>
+</svg>
