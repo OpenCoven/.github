@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="120" viewBox="0 0 240 120" role="img" aria-labelledby="title">
+<title id="title">Coven Chat</title>
+<rect x="0.5" y="3.5" width="235.5" height="113" rx="11" fill="#1B1920" stroke="#433C4E"/>
+<g transform="translate(189 18) scale(0.65)" fill="none" stroke="#9A8ECD" stroke-width="1.35" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h34v22H18l-7 6v-6H3z"/><path d="M10 12h19m-19 7h12"/></g>
+<text x="15" y="25" font-family="monospace" font-size="10.5" fill="#B3A7DC" font-weight="650" letter-spacing=".8">03 / CONVERSATION</text>
+<text x="15" y="57" font-family="system-ui,sans-serif" font-size="23" fill="#F4F1F7" font-weight="650">Coven Chat</text>
+<text x="15" y="82" font-family="system-ui,sans-serif" font-size="14" fill="#CEC8D6" font-weight="400">Chat with familiars through</text>
+<text x="15" y="100" font-family="system-ui,sans-serif" font-size="14" fill="#CEC8D6" font-weight="400">the local Coven CLI.</text>
+</svg>
