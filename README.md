@@ -1,5 +1,7 @@
 # OpenCoven/.github
 
+<img src="profile/assets/readme-kit/reference.svg" width="100%" alt="" />
+
 Organization profile, community health files, and shared GitHub defaults for [OpenCoven](https://github.com/OpenCoven).
 
 The public organization page is rendered from [`profile/README.md`](profile/README.md). The other files here are **defaults**: GitHub uses them in any OpenCoven repository that does not ship its own copy.
