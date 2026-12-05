@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101015"/><stop offset=".59" stop-color="#24212D"/><stop offset="1" stop-color="#15121B"/></linearGradient><pattern id="grain" width="29" height="31" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r=".8" fill="#9A8ECD" opacity=".22"/><circle cx="19" cy="20" r=".7" fill="#CABFEA" opacity=".19"/></pattern></defs>
+<rect x="4" y="4" width="1192" height="182" rx="20" fill="url(#bg)" stroke="#6F6487" stroke-width="1.5"/><rect x="13" y="13" width="1174" height="164" rx="13" fill="url(#grain)"/><path d="M30 59h1140" stroke="#9A8ECD" opacity=".26" stroke-dasharray="2 6"/>
+<g transform="translate(945 39) scale(1.35)" stroke="#9A8ECD" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".64"><rect x="1" y="8" width="110" height="82" rx="13"/><path d="M2 28h109m-84 18 12 11-12 11m20 1h33"/><circle cx="13" cy="18" r="2"/><circle cx="22" cy="18" r="2"/><circle cx="31" cy="18" r="2"/></g>
+<g font-family="ui-monospace,monospace"><text id="eyebrow" x="30" y="39" fill="#C9BDEB" font-size="15" letter-spacing="1.25" font-weight="700">02 / BOOT SEQUENCE</text></g>
+<g font-family="system-ui,sans-serif"><text id="title" x="29" y="96" fill="#F7F2EB" font-weight="730" font-size="50">Enter through the terminal</text>
+<text id="sub0" x="30" y="134" fill="#E4DAF4" font-size="22">Copy the commands • check your setup</text><text id="sub1" x="30" y="159" fill="#E4DAF4" font-size="22">Choose a harness and start a project</text></g>
+<path d="M1162 171h15v-15" fill="none" stroke="#9A8ECD" stroke-width="1.6" opacity=".8"/>
+</svg>
