@@ -25,7 +25,8 @@
       "repository": ".github",
       "responsibility": "Own schemas, registry, ADRs, policies, deterministic validation, generated views, and reusable read-only workflows.",
       "issues": [
-        "OpenCoven/.github#5"
+        "OpenCoven/.github#5",
+        "OpenCoven/.github#12"
       ],
       "state": "in-progress"
     },
@@ -36,6 +37,14 @@
         "OpenCoven/.github#6"
       ],
       "state": "blocked-on-admin-application"
+    },
+    {
+      "repository": ".github",
+      "responsibility": "Verify immutable consumer pins for the two-repository agent-readiness pilot.",
+      "issues": [
+        "OpenCoven/.github#8"
+      ],
+      "state": "awaiting-consumer-evidence"
     },
     {
       "repository": ".github",
@@ -69,7 +78,9 @@
       "id": "EC-04",
       "statement": "Current public GitHub inventory reconciles without undeclared drift.",
       "state": "open",
-      "evidence": []
+      "evidence": [
+        "https://api.github.com/orgs/OpenCoven/repos?type=public&per_page=100"
+      ]
     },
     {
       "id": "EC-05",
@@ -84,6 +95,6 @@
       "evidence": []
     }
   ],
-  "review_by": "2026-12-02",
+  "review_by": "2026-12-20",
   "authority_boundary": "This initiative coordinates responsibility and evidence. It does not grant protected identity, authorization, runtime, persistence, release, publication, or GitHub-administration authority."
 }

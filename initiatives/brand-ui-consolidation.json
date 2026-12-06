@@ -8,7 +8,7 @@
   "decision_owner": "BunsDev",
   "technical_dri": "BunsDev",
   "ownership_status": "bootstrap-single-owner",
-  "outcome": "Preserve one canonical Brand profile, keep UI as a mechanically pinned specimen laboratory, and keep Cave authoritative for production component behavior.",
+  "outcome": "Preserve one canonical Brand profile, verify the shared UI library and specimen app against its immutable Brand pin, and verify production design behavior in consuming products, starting with Cave.",
   "non_goals": [
     "Creating another canonical token/profile root.",
     "Treating a design mock or specimen as production behavior.",
@@ -26,11 +26,11 @@
       "repository": "brand",
       "responsibility": "Own the sole normative visual identity, voice, and versioned public-web profile.",
       "issues": [],
-      "state": "in-progress"
+      "state": "versioned-profile-available"
     },
     {
       "repository": "ui",
-      "responsibility": "Consume an immutable Brand profile and remain explicitly noncanonical for production behavior.",
+      "responsibility": "Maintain reusable components, blocks, the registry, and specimens. Verify the immutable Brand pin and leave production composition and behavior with each consuming product.",
       "issues": [],
       "state": "in-progress"
     },
@@ -42,7 +42,7 @@
     },
     {
       "repository": "coven-design-system",
-      "responsibility": "Extract non-duplicative work and retire its canonical claim after consumer migration.",
+      "responsibility": "Identify consumers and replacements, migrate reusable work with provenance, and resolve the competing canonical token claim before retirement.",
       "issues": [],
       "state": "planned"
     },
@@ -59,8 +59,10 @@
     {
       "id": "EC-01",
       "statement": "Brand exposes one versioned normative public profile.",
-      "state": "open",
-      "evidence": []
+      "state": "met",
+      "evidence": [
+        "https://github.com/OpenCoven/brand/blob/798e2f5f2f1a69f5d156ccc0a9aafc4f7da55fc8/web/profile.json"
+      ]
     },
     {
       "id": "EC-02",
@@ -87,6 +89,6 @@
       "evidence": []
     }
   ],
-  "review_by": "2026-12-02",
+  "review_by": "2027-01-05",
   "authority_boundary": "This initiative coordinates responsibility and evidence. It does not grant protected identity, authorization, runtime, persistence, release, publication, or GitHub-administration authority."
 }

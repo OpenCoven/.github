@@ -24,9 +24,10 @@
   "workstreams": [
     {
       "repository": ".github",
-      "responsibility": "Maintain disposition records, retirement procedure, drift evidence, and portfolio exit criteria.",
+      "responsibility": "Maintain disposition records, retirement procedure, drift evidence, and portfolio exit criteria. Review unregistered public repositories and obtain owner evidence for the absent hackathon record.",
       "issues": [
-        "OpenCoven/.github#5"
+        "OpenCoven/.github#5",
+        "OpenCoven/.github#9"
       ],
       "state": "in-progress"
     },
@@ -44,7 +45,7 @@
     },
     {
       "repository": "ui",
-      "responsibility": "Remain a specimen lab and consume Brand without claiming production authority.",
+      "responsibility": "Maintain the shared library, registry, and specimen app under the Brand profile while consumers own their production UI.",
       "issues": [],
       "state": "in-progress"
     },
@@ -76,7 +77,7 @@
     },
     {
       "id": "EC-03",
-      "statement": "Each consolidation preserves licenses, provenance, issues, releases, and useful history.",
+      "statement": "Each consolidation preserves licenses, provenance, issues, releases, and useful history. Record consumers, distribution surfaces, and a rollback path before migration.",
       "state": "open",
       "evidence": []
     },
@@ -99,6 +100,6 @@
       "evidence": []
     }
   ],
-  "review_by": "2026-12-02",
+  "review_by": "2026-12-20",
   "authority_boundary": "This initiative coordinates responsibility and evidence. It does not grant protected identity, authorization, runtime, persistence, release, publication, or GitHub-administration authority."
 }
