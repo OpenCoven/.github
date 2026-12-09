@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="72" viewBox="0 0 480 72" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Summon your Familiar</title>
+  <desc id="desc">Created with Coven Wand. A charcoal and lavender OpenCoven sign-off button.</desc>
+  <a href="https://opencoven.ai" aria-label="Summon your Familiar — OpenCoven">
+  <rect x="0.5" y="0.5" width="479" height="71" rx="11.5" fill="#1C1A23" stroke="#40394A"/>
+  <path d="M1.5 23V49" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+  <rect x="20" y="23" width="29" height="26" rx="5" fill="#2C2639"/>
+  <g stroke="#B3A7DC" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26.7 42.3L38.4 30.6L40.4 32.6L28.7 44.3Z"/>
+    <path d="M35.8 33.2L37.8 35.2"/>
+    <path d="M28.8 27.8V32.2M26.6 30H31"/>
+    <path d="M42.2 38.3V41.7M40.5 40H43.9" opacity=".7"/>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="66" y="34" fill="#F4F1F7" font-size="21" font-weight="700" letter-spacing="-.45">Summon your Familiar</text>
+    <text x="66" y="51" fill="#B3A7DC" fill-opacity=".85" font-size="11.5" font-weight="400" letter-spacing=".1">Created with Coven Wand</text>
+  </g>
+  <path d="M321 36H387" stroke="#9A8ECD" stroke-opacity=".38" stroke-width=".8" stroke-linecap="round" stroke-dasharray="1 4"/>
+  <g stroke="#9A8ECD" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M418 24C419 31.6 420.6 34.2 427 36C420.6 37.8 419 40.4 418 48C417 40.4 415.4 37.8 409 36C415.4 34.2 417 31.6 418 24Z"/>
+    <path d="M402 25.7V30.3M399.7 28H404.3" opacity=".7"/>
+    <circle cx="431" cy="43" r="1.25" opacity=".65"/>
+  </g>
+  </a>
+</svg>
